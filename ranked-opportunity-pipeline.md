@@ -30,11 +30,11 @@ Every opportunity scored on 5 dimensions (1-5 scale):
 - **Risk:** Insurance carriers may resist independent estimates. Legal complexity around estimate disputes.
 - **VERY similar to ClaimScribe** — same photo-to-scope pattern, same insurance fight, could share AI infrastructure.
 
-### 🥈 2. ClaimScribe AI — Already Spec'd ✅
+### ~~2. ClaimScribe AI~~ — ❌ KILLED (May 2026)
 **Score: 23/25** | Pain: 5 | AI: 5 | Market: 4 | Incumbent Weakness: 5 | Build Speed: 4
 
-- Already fully spec'd with competitor analysis, product spec, build prompt, and marketing site.
-- Ready to build the moment you greenlight.
+- ~~Already fully spec'd with competitor analysis, product spec, build prompt, and marketing site.~~
+- **Killed by founder decision, May 2026.** App and site archived.
 
 ### 🥉 3. RoofScope AI — Photo-to-Estimate for Roofing
 **Score: 22/25** | Pain: 5 | AI: 5 | Market: 5 | Incumbent Weakness: 4 | Build Speed: 3
@@ -140,12 +140,21 @@ All use: photos → AI validates compliance → generates regulatory report.
 
 ---
 
-## RECOMMENDATION
+## RECOMMENDATION (Updated May 2026)
 
-**Build ClaimScribe AI first** (already fully spec'd, biggest gap confirmed).
+**DO NOT BUILD ANYTHING NEW.** Validate via GTM engineering first.
 
-**Then fork the AI pipeline for Auto Body AI** — same photo-to-scope pattern, louder pain ($3K-5K/mo incumbent pricing), 82K shops. This could be the highest-revenue product in the portfolio.
+**Priority 1: Validate existing products (FenceCalc, FireLog, CraneCheck)**
+- These are already built. Run outbound under Arcline domains via Instantly.
+- If <1% positive reply rate after 500 sends = kill the product, don't waste more time.
+- If validated → deploy and sell.
 
-**Then RoofScope AI** — same pattern again, 108K contractors, AccuLynx at $5K/mo is begging to be disrupted.
+**Priority 2: Validate pipeline candidates via outbound BEFORE building**
+- AutoBody AI (highest score, $299 ARPU, 82K shops)
+- RoofScope AI ($199 ARPU, AccuLynx at $5K/mo = massive price gap)
+- HVAC LoadAI ($149 ARPU, Wrightsoft from 1981 = begging for disruption)
 
-**The flywheel:** Each product improves the shared computer vision model. Damage detection for restoration informs damage detection for auto body informs damage detection for roofing. The portfolio compounds.
+**Kill criteria:** <1% positive reply rate after 500 sends = dead market. Move on.
+**Greenlight criteria:** 5+ calls confirming willingness to pay at target ARPU = build.
+
+**The lesson from Q1 2026:** We built 6+ products and shelved half without a single paying customer. Never again. Conversations prove demand. Code doesn't.

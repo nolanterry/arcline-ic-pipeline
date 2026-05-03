@@ -25,7 +25,7 @@ Every opportunity is bucketed by **AI Pattern** (the underlying technology play)
 
 | # | Product | Vertical | ARPU | Pain | Moat | TAM | Speed | Rev | Total | Status |
 |---|---------|----------|------|------|------|-----|-------|-----|-------|--------|
-| 1 | ClaimScribe AI | Restoration contractors | $249/mo | 5 | 3 | 3 | 5 | 4 | **20** | Spec'd + app built + site live |
+| 1 | ~~ClaimScribe AI~~ | Restoration contractors | $249/mo | 5 | 3 | 3 | 5 | 4 | **20** | ❌ KILLED May 2026 |
 | 2 | AutoBody AI | Collision repair shops | $299/mo | 5 | 3 | 4 | 4 | 5 | **21** | Spec'd + site live |
 | 3 | RoofScope AI | Roofing contractors | $199/mo | 5 | 3 | 4 | 3 | 4 | **19** | Spec'd, site prompt ready |
 | 4 | Home Inspector AI | Home inspectors | $149/mo | 4 | 2 | 2 | 4 | 3 | **15** | Concept only |
@@ -164,29 +164,34 @@ For each candidate, the committee should decide:
 
 ### Recommended Discussion Order
 
-**Round 1 — Ship Now (apps/sites exist):**
-- ClaimScribe AI (20) — App built, site live. Ship or kill?
-- AutoBody AI (21) — Site live, spec done. Build app?
-- FenceCalc — Live product. Keep investing or sunset?
+**Round 1 — Validate Existing (already built, need customers):**
+- FenceCalc — Live product. Run Arcline outbound, prove demand or kill.
+- FireLog — MVP built. Same validation test.
+- CraneCheck — MVP built. Same validation test.
 
-**Round 2 — High-Conviction New Bets:**
-- TradesLine AI (21) — Different lane, highest moat, huge TAM. Worth the harder build?
-- BookkeeperAI (21) — Highest retention, massive TAM. Worth the complexity?
-- SubSafe (19) — Fastest build, lowest ARPU, viral potential. Quick win?
+**Round 2 — Validate Pipeline (outbound BEFORE code):**
+- AutoBody AI (21) — Highest score. Can we reach shop owners via cold email?
+- TradesLine AI (21) — Different lane, highest moat. Can we demo voice via outbound?
+- BookkeeperAI (21) — Highest retention. Crowded category — what's our angle?
 
 **Round 3 — Portfolio Strategy:**
-- How many lanes do we want to be in? (Focus on 1 lane or diversify?)
-- Do we want all photo products (fast to ship, low moat) or mix in voice/agentic (slower, higher moat)?
-- What's the 12-month portfolio target? (2 products at $50K MRR each? Or 5 products at $10K MRR each?)
+- Validate 3+ verticals simultaneously via Arcline domains on Instantly
+- Kill anything under 1% positive reply rate after 500 sends
+- Only build AFTER 5+ confirmed willingness-to-pay conversations
+- No new code until validation passes
 
 ---
 
-## MY BIAS (For Transparency)
+## CURRENT STANCE (May 2026)
 
-If I'm voting:
-1. **GREENLIGHT ClaimScribe** — it's built, ship it, validate the photo-to-scope pattern
-2. **GREENLIGHT one non-photo product** — either TradesLine (voice) or BookkeeperAI (agentic) to diversify the portfolio beyond photo analysis
-3. **SPEC SubSafe** — fastest build, viral distribution, even at $49/mo the volume play is compelling
-4. **PARK everything else** until products 1-2 have paying customers
+**No more building without validation.** Q1 2026 lesson: 6+ products built, multiple shelved, zero paying customers.
 
-The biggest strategic risk is building 5 photo-to-report products that all get commoditized simultaneously. Diversifying across lanes is insurance.
+**New operating model:**
+1. Run outbound validation on ALL existing products (FenceCalc, FireLog, CraneCheck) simultaneously
+2. Run outbound validation on top pipeline candidates (AutoBody AI, RoofScope, HVAC LoadAI) — landing page only, no app
+3. Kill anything that fails validation (<1% positive reply @ 500 sends)
+4. Double down on winners with actual product investment
+
+**Infrastructure:** Arcline-branded domains on Instantly. Clay for list building. One-pager landing pages per product.
+
+The biggest strategic risk was building without customers. That era is over.
